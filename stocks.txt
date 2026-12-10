@@ -1,0 +1,505 @@
+GOOGL,Alphabet Inc. (Class A),295.77,284.78,XLC
+GOOG,Alphabet Inc. (Class C),292.52,283.93,XLC
+META,Meta Platforms,641.69,610.15,XLC
+NFLX,Netflix,62.15,63.41,XLC
+DIS,Walt Disney Company,118.97,116.75,XLC
+VZ,Verizon,46.36,45.69,XLC
+TMUS,T-Mobile US,169.95,162.01,XLC
+T,AT&T,22.18,21.63,XLC
+CMCSA,Comcast,25.16,24.39,XLC
+WBD,Warner Bros. Discovery,2.22,2.126,XLC
+LYV,Live Nation Entertainment,178.45,175.25,XLC
+FOXA,Fox Corporation (Class A),68.42,66.64,XLC
+FOX,Fox Corporation (Class B),61.11,59.5,XLC
+OMC,Omnicom Group,87.98,86.37,XLC
+CHTR,Charter Communications,138.39,118.07,XLC
+NWS,News Corp (Class B),29.885,28.96,XLC
+NWSA,News Corp (Class A),26.97,26.385,XLC
+TKO,TKO Group Holdings,195.42,191,XLC
+MTCH,Match Group,41.63,39.03,XLC
+GSAT,Globalstar,86.29,84.32,XLC
+CNK,Cinemark Holdings,40.8,38.9,XLC
+SPHR,Sphere Entertainment,125.56,120.02,XLC
+LUMN,Lumen Technologies,4.09,3.99,XLC
+MGNI,Magnite,29.29,27.39,XLC
+LION,Lionsgate Studios,4.6699,4.2,XLC
+MSGE,Madison Square Garden Entertainment,79.49,77.06,XLC
+BATRA,Atlanta Braves Holdings,56.66,55.43,XLC
+TDS,Telephone and Data Systems,31.4,32.87,XLC
+AMZN,Amazon,266.66,259.3,XLY
+TSLA,Tesla,390.22,358.22,XLY
+HD,Home Depot,348.69,343.47,XLY
+MCD,McDonald's,271.97,276.52,XLY
+TJX,TJX Companies,134.37,135.3,XLY
+LOW,Lowe's,227.73,224.55,XLY
+SBUX,Starbucks,106.44,105.41,XLY
+BKNG,Booking Holdings,159.58,160.665,XLY
+ABNB,Airbnb,186.78,189.99,XLY
+MAR,Marriott International,423.16,416.47,XLY
+RCL,Royal Caribbean,323.27,327.16,XLY
+HLT,Hilton Worldwide,373.09,370.45,XLY
+CVNA,Carvana,72.37,73.57,XLY
+DASH,DoorDash,171.51,179.67,XLY
+ROST,Ross Stores,231.68,231.09,XLY
+ORLY,O'Reilly Automotive,92.19,89.89,XLY
+GM,General Motors,86,86.16,XLY
+NKE,Nike,37.99,38.59,XLY
+GRMN,Garmin,283.03,285.57,XLY
+EBAY,eBay,120.92,121.96,XLY
+AZO,AutoZone,3259.7,3216.35,XLY
+F,Ford Motor,11.91,12.44,XLY
+CMG,Chipotle Mexican Grill,35.28,34.43,XLY
+YUM,Yum! Brands,161.33,161.14,XLY
+DHI,D.R. Horton,145.55,152.28,XLY
+CCL,Carnival,29.23,29.58,XLY
+EXPE,Expedia Group,257.97,259.24,XLY
+WSM,Williams-Sonoma,254.05,254.06,XLY
+ULTA,Ulta Beauty,660.66,644.76,XLY
+TPR,Tapestry,132.41,132.8,XLY
+DRI,Darden Restaurants,228.74,226.35,XLY
+LVS,Las Vegas Sands,40.39,40.73,XLY
+PHM,PulteGroup,127.01,132.49,XLY
+RL,Ralph Lauren,386.3,376.56,XLY
+BBY,Best Buy,104.07,99.63,XLY
+LEN,Lennar,83.61,88.74,XLY
+TSCO,Tractor Supply,36.45,36.35,XLY
+GPC,Genuine Parts,123.34,122.8,XLY
+HAS,Hasbro,120.55,118.91,XLY
+NVR,NVR Inc.,5853.92,6298.29,XLY
+LULU,lululemon athletica,105.65,110.79,XLY
+DECK,Deckers Outdoor,86.82,86.71,XLY
+DPZ,Domino's Pizza,341.72,334.28,XLY
+WYNN,Wynn Resorts,85.06,83.11,XLY
+MGM,MGM Resorts,33.49,32.34,XLY
+NCLH,Norwegian Cruise Line,17.96,17.92,XLY
+APTV,Aptiv,38.75,39.44,XLY
+WMT,Walmart,128.09,125.52,XLP
+COST,Costco,1106.21,1053.56,XLP
+KO,Coca-Cola,99.25,95.67,XLP
+PG,Procter & Gamble,169.8,165.4,XLP
+PM,Philip Morris International,198.96,197.88,XLP
+PEP,PepsiCo,145.44,141.34,XLP
+MO,Altria,78.64,76.12,XLP
+MNST,Monster Beverage,46.46,45.72,XLP
+MDLZ,Mondelez International,67.54,66.02,XLP
+CL,Colgate-Palmolive,99.67,96.56,XLP
+TGT,Target,161.45,158.41,XLP
+KMB,Kimberly-Clark,109.43,108.43,XLP
+KDP,Keurig Dr Pepper,36.34,36.63,XLP
+KR,Kroger,70.8,67.7,XLP
+EL,Estee Lauder,111.75,110.06,XLP
+SYY,Sysco,77.1,76.86,XLP
+HSY,Hershey,174.27,178.08,XLP
+ADM,Archer-Daniels-Midland,72.9,69.97,XLP
+KHC,Kraft Heinz,25.11,24.61,XLP
+DG,Dollar General,134.14,133.75,XLP
+CHD,Church & Dwight,113,109.33,XLP
+CASY,Casey's General Stores,712.08,687.64,XLP
+DLTR,Dollar Tree,138.08,131.14,XLP
+STZ,Constellation Brands,145.61,141.97,XLP
+TSN,Tyson Foods,58.82,59.68,XLP
+BG,Bunge,101.65,99.1,XLP
+GIS,General Mills,34.32,35.51,XLP
+SJM,J.M. Smucker,132.69,130.55,XLP
+CLX,Clorox,109.46,99.96,XLP
+MKC,McCormick,46.96,48.4,XLP
+HRL,Hormel Foods,22.09,21.95,XLP
+XOM,ExxonMobil,170.59,165.87,XLE
+CVX,Chevron,219.89,212.61,XLE
+COP,ConocoPhillips,142.28,136.27,XLE
+MPC,Marathon Petroleum,414.65,372.74,XLE
+VLO,Valero Energy,379.83,346.45,XLE
+PSX,Phillips 66,264.9,245.72,XLE
+WMB,Williams Companies,69.09,64.08,XLE
+EOG,EOG Resources,158.32,147.13,XLE
+KMI,Kinder Morgan,31.92,29.96,XLE
+TRGP,Targa Resources,297.33,264.59,XLE
+OXY,Occidental Petroleum,58.75,56.38,XLE
+OKE,ONEOK,89.75,85.19,XLE
+DVN,Devon Energy,46.58,42.21,XLE
+FANG,Diamondback Energy,184.93,178.96,XLE
+BKR,Baker Hughes,49.44,47.87,XLE
+EQT,EQT Corp,52.81,49.4,XLE
+HAL,Halliburton,33.78,31.84,XLE
+EXE,Expand Energy,88.53,84.6,XLE
+TPL,Texas Pacific Land,291.91,272.36,XLE
+APA,APA Corporation,48.44,44.63,XLE
+SLB,SLB,51.67,49.92,XLE
+JPM,JPMorgan Chase,346.19,334.49,XLF
+V,Visa,425.76,422.65,XLF
+MA,Mastercard,661.19,652.7,XLF
+BAC,Bank of America,51.02,49.42,XLF
+MS,Morgan Stanley,190.65,181.44,XLF
+GS,Goldman Sachs,916.56,865.82,XLF
+WFC,Wells Fargo,86.05,83.94,XLF
+AXP,American Express,320.6,320.99,XLF
+C,Citigroup,124.01,119.05,XLF
+BLK,BlackRock,1222.91,1178.87,XLF
+SCHW,Charles Schwab,92.98,91.49,XLF
+CB,Chubb,375.74,365.02,XLF
+SPGI,S&P Global,473.59,467.8,XLF
+PGR,Progressive,235.78,227.77,XLF
+COF,Capital One,195.08,201.87,XLF
+CME,CME Group,317.97,305.89,XLF
+BNY,Bank of New York Mellon,153.41,147.72,XLF
+ICE,Intercontinental Exchange,178.51,172.27,XLF
+MRSH,Marsh,207.78,204.82,XLF
+USB,U.S. Bancorp,60.99,59.45,XLF
+BX,Blackstone,120.19,119.5,XLF
+PNC,PNC Financial Services,232.29,225.38,XLF
+MCO,Moody's,508.2,505.67,XLF
+KKR,KKR & Co.,98.05,96.48,XLF
+TRV,Travelers,403.23,395.2,XLF
+APO,Apollo Global Management,123.47,116.75,XLF
+AJG,Arthur J. Gallagher,282.94,281.61,XLF
+AON,Aon,338.31,334.81,XLF
+HOOD,Robinhood Markets,77.86,80.91,XLF
+ALL,Allstate,267.64,254.81,XLF
+MET,MetLife,102.65,98.27,XLF
+AFL,Aflac,127.61,124.06,XLF
+NDAQ,Nasdaq Inc.,108.47,107.12,XLF
+TFC,Truist Financial,49.97,49.38,XLF
+XYZ,Block Inc.,84.58,85.48,XLF
+FITB,Fifth Third Bancorp,54.5,53.04,XLF
+PYPL,PayPal,59.28,59.24,XLF
+STT,State Street,173.45,165.56,XLF
+MSCI,MSCI Inc.,658.17,641.01,XLF
+AMP,Ameriprise Financial,519.43,501.49,XLF
+AIG,American International Group,82.86,77.75,XLF
+PRU,Prudential Financial,123.55,119.24,XLF
+CBOE,Cboe Global Markets,375.42,353.27,XLF
+IBKR,Interactive Brokers,81.79,75.82,XLF
+HIG,Hartford Insurance Group,137.48,133.99,XLF
+ACGL,Arch Capital Group,109.61,107.28,XLF
+FISV,Fiserv,63.78,62.88,XLF
+COIN,Coinbase,127.645,134.76,XLF
+RJF,Raymond James,168.64,162.81,XLF
+NTRS,Northern Trust,178.24,172.76,XLF
+HBAN,Huntington Bancshares,15.82,15.47,XLF
+MTB,M&T Bank,221.12,217.75,XLF
+WTW,Willis Towers Watson,335.34,328.86,XLF
+ARES,Ares Management,134.61,133.98,XLF
+CPAY,Corpay,462.22,455.16,XLF
+CINF,Cincinnati Financial,189.65,185.48,XLF
+WRB,W.R. Berkley,77.44,75.23,XLF
+CFG,Citizens Financial Group,65.26,63.24,XLF
+RF,Regions Financial,28.86,28.31,XLF
+GPN,Global Payments,91.9,97.4,XLF
+PFG,Principal Financial Group,113.55,110.91,XLF
+BRO,Brown & Brown,71.93,72.12,XLF
+TROW,T. Rowe Price,108.93,108.41,XLF
+KEY,KeyCorp,21.46,20.85,XLF
+L,Loews,111.9,109.71,XLF
+SYF,Synchrony Financial,72.25,73.74,XLF
+BEN,Franklin Templeton,36.02,33.73,XLF
+EG,Everest Group,427.19,411.11,XLF
+AIZ,Assurant,322.11,307,XLF
+FIS,Fidelity National Information Services,29.54,28.73,XLF
+ERIE,Erie Indemnity,274.73,273.07,XLF
+IVZ,Invesco,28.92,27.08,XLF
+JKHY,Jack Henry & Associates,177.67,173.23,XLF
+GL,Globe Life,160.74,157.18,XLF
+FDS,FactSet,332.69,327.89,XLF
+LLY,Eli Lilly,1443.5,1354,XLV
+JNJ,Johnson & Johnson,285.75,276.22,XLV
+ABBV,AbbVie,295.03,291.31,XLV
+UNH,UnitedHealth Group,407.46,394.15,XLV
+MRK,Merck,147.76,146.73,XLV
+TMO,Thermo Fisher Scientific,700.22,694.76,XLV
+AMGN,Amgen,465.67,460.42,XLV
+GILD,Gilead Sciences,168.08,166.89,XLV
+ABT,Abbott Laboratories,108.52,109.93,XLV
+PFE,Pfizer,28.89,29.39,XLV
+DHR,Danaher,233.02,230.25,XLV
+ISRG,Intuitive Surgical,443.59,452.8,XLV
+VRTX,Vertex Pharmaceuticals,538.6,547.09,XLV
+MDT,Medtronic,102.86,101.8,XLV
+BMY,Bristol-Myers Squibb,63.43,62.14,XLV
+MCK,McKesson,1102.81,1060.84,XLV
+SYK,Stryker,309.64,325.87,XLV
+CVS,CVS Health,89.35,83.85,XLV
+HCA,HCA Healthcare,499.05,494.99,XLV
+REGN,Regeneron Pharmaceuticals,955.47,904.35,XLV
+ELV,Elevance Health,429.69,425.62,XLV
+WAT,Waters,460.25,457.6,XLV
+MRNA,Moderna,206.45,254.19,XLV
+CI,Cigna Group,297,293.59,XLV
+COR,Cencora,359.03,333.56,XLV
+CAH,Cardinal Health,281.1,271.72,XLV
+BSX,Boston Scientific,44.34,42.75,XLV
+EW,Edwards Lifesciences,107.15,102.14,XLV
+BDX,Becton Dickinson,218.03,211.88,XLV
+IDXX,IDEXX Laboratories,704.23,676.04,XLV
+HUM,Humana,450,433.74,XLV
+A,Agilent Technologies,173.96,174.76,XLV
+VEEV,Veeva Systems,301.53,303.73,XLV
+IQV,IQVIA,265.12,271.83,XLV
+GEHC,GE HealthCare,83.02,82.38,XLV
+BIIB,Biogen,253.4,248.35,XLV
+CNC,Centene,71.27,69.74,XLV
+MTD,Mettler-Toledo,1738.91,1722.15,XLV
+ZTS,Zoetis,83.82,79.4,XLV
+RMD,ResMed,239.53,210.7,XLV
+ILMN,Illumina,207.01,213.13,XLV
+DXCM,DexCom,83.33,79.41,XLV
+LH,Labcorp,370.48,366.57,XLV
+WST,West Pharmaceutical Services,416.42,399.81,XLV
+DGX,Quest Diagnostics,259.6,255.63,XLV
+INCY,Incyte,120.97,119.65,XLV
+VTRS,Viatris,20.82,19.91,XLV
+ZBH,Zimmer Biomet,103.21,105.59,XLV
+RVTY,Revvity,154.39,155.11,XLV
+CRL,Charles River Laboratories,337.97,337.52,XLV
+SOLV,Solventum,89.08,90.38,XLV
+BAX,Baxter International,25.81,25.79,XLV
+COO,Cooper Companies,62.65,62.36,XLV
+ALGN,Align Technology,168.32,166,XLV
+TECH,Bio-Techne,72.8,72.78,XLV
+UHS,Universal Health Services,194.07,195.5,XLV
+DVA,DaVita,174.56,191.35,XLV
+PODD,Insulet,152.48,146.51,XLV
+HSIC,Henry Schein,86.22,86.05,XLV
+GE,GE Aerospace,331.81,323.24,XLI
+CAT,Caterpillar,600.2,558.63,XLI
+RTX,RTX Corporation,198.58,189.53,XLI
+GEV,GE Vernova,803.13,774.11,XLI
+DE,Deere & Company,673.54,671.65,XLI
+UNP,Union Pacific,302.44,290.16,XLI
+UBER,Uber Technologies,69.69,68.59,XLI
+LMT,Lockheed Martin,596.04,567.08,XLI
+ETN,Eaton,352.97,341.72,XLI
+BA,Boeing,171.5,173.4,XLI
+ADP,Automatic Data Processing,309.93,303.35,XLI
+PH,Parker-Hannifin,955.68,917.79,XLI
+GD,General Dynamics,363.46,354.06,XLI
+WM,Waste Management,243.83,236.26,XLI
+CSX,CSX,52.05,49.12,XLI
+UPS,United Parcel Service,112.4,108.3,XLI
+MMM,3M,183.66,185.15,XLI
+TT,Trane Technologies,417.99,401.76,XLI
+EMR,Emerson Electric,166.38,162.35,XLI
+PWR,Quanta Services,602.01,540.9,XLI
+CTAS,Cintas,226.24,222.36,XLI
+HWM,Howmet Aerospace,220.82,205.81,XLI
+JCI,Johnson Controls,139.33,135.03,XLI
+ITW,Illinois Tool Works,287.52,280.95,XLI
+NOC,Northrop Grumman,550.43,525.01,XLI
+VRT,Vertiv,202.07,182.86,XLI
+RSG,Republic Services,252.99,246.85,XLI
+FDX,FedEx,324.14,308.14,XLI
+NSC,Norfolk Southern,327.88,319.94,XLI
+HON,Honeywell International,222.46,220.05,XLI
+GWW,W.W. Grainger,1489.3,1440.7,XLI
+URI,United Rentals,1124.56,1055.57,XLI
+TDG,TransDigm,1217.28,1197.01,XLI
+FAST,Fastenal,55.19,52.99,XLI
+CMI,Cummins,452.18,450.07,XLI
+BE,Bloom Energy,191.99,173.24,XLI
+DAL,Delta Air Lines,86.25,87.2,XLI
+PCAR,PACCAR,106.66,101.98,XLI
+AME,AMETEK,242.11,228.67,XLI
+HONA,Honeywell Aerospace,165.01,152.92,XLI
+LHX,L3Harris Technologies,272.35,259.89,XLI
+WAB,Wabtec,297.96,283.59,XLI
+FERG,Ferguson Enterprises,256.47,233.7,XLI
+ROK,Rockwell Automation,402.46,375.86,XLI
+CARR,Carrier Global,54.2,52.38,XLI
+PAYX,Paychex,115.68,117.06,XLI
+FIX,Comfort Systems USA,1112.5,1017.5,XLI
+ODFL,Old Dominion Freight Line,174.54,164.92,XLI
+UAL,United Airlines,109.31,112.74,XLI
+IR,Ingersoll Rand,85.06,82.99,XLI
+OTIS,Otis Worldwide,77.5,78.96,XLI
+CPRT,Copart,31.83,31.95,XLI
+EME,EMCOR Group,659.36,608.45,XLI
+VLTO,Veralto,118.25,117.09,XLI
+DOV,Dover,209.95,203.85,XLI
+VRSK,Verisk Analytics,207.82,204.59,XLI
+AXON,Axon Enterprise,315.43,313,XLI
+EXPD,Expeditors International,194.8,184.61,XLI
+HUBB,Hubbell,436.98,429.45,XLI
+EFX,Equifax,188.12,189.59,XLI
+LUV,Southwest Airlines,44.94,44.45,XLI
+JBHT,J.B. Hunt Transport,232.85,217.55,XLI
+XYL,Xylem,94.18,97.83,XLI
+FTV,Fortive,67.92,65.37,XLI
+FDXF,FedEx Freight,133.93,123.56,XLI
+SNA,Snap-on,368.62,367.22,XLI
+ROL,Rollins,38.88,37.95,XLI
+J,Jacobs Solutions,158.23,148.9,XLI
+NDSN,Nordson,324.74,309.86,XLI
+IEX,IDEX,237.63,226.99,XLI
+SWK,Stanley Black & Decker,113.27,114.85,XLI
+ALLE,Allegion,191.98,185.39,XLI
+MAS,Masco,84.68,82.22,XLI
+LDOS,Leidos,130.53,132.68,XLI
+CHRW,C.H. Robinson,134.46,125.33,XLI
+TXT,Textron,83.65,83.54,XLI
+HII,Huntington Ingalls,306.24,288.74,XLI
+LII,Lennox International,352.02,341.97,XLI
+GNRC,Generac,190.77,176.78,XLI
+PNR,Pentair,68.3,68.12,XLI
+AOS,A.O. Smith,64.24,64.55,XLI
+LIN,Linde,0.4,467.6,XLB
+NEM,Newmont,113.14,120.91,XLB
+ECL,Ecolab,309.27,300.68,XLB
+FCX,Freeport-McMoRan,59.24,59.42,XLB
+SHW,Sherwin-Williams,349.89,344.1,XLB
+APD,Air Products & Chemicals,316.53,304.84,XLB
+CRH,CRH,93.16,94.81,XLB
+NUE,Nucor,251.73,244.97,XLB
+MLM,Martin Marietta Materials,513.61,518.15,XLB
+VMC,Vulcan Materials,278.63,282.72,XLB
+STLD,Steel Dynamics,229.43,222.9,XLB
+PPG,PPG Industries,122.56,122.38,XLB
+DOW,Dow Inc.,33.04,31.4,XLB
+PKG,Packaging Corp of America,251.02,249.7,XLB
+SW,Smurfit Westrock,42.35,44.09,XLB
+LYB,LyondellBasell,64.43,60.72,XLB
+DD,DuPont de Nemours,153.78,146.52,XLB
+IFF,International Flavors & Fragrances,81.16,82.62,XLB
+AMCR,Amcor,43.8,44.87,XLB
+CF,CF Industries,125.09,119.39,XLB
+IP,International Paper,34.43,34.53,XLB
+BALL,Ball Corporation,65.47,65.92,XLB
+AVY,Avery Dennison,188.03,186.78,XLB
+ALB,Albemarle,93.53,99.25,XLB
+MOS,Mosaic,21.92,22.36,XLB
+WELL,Welltower,244.46,245.01,XLRE
+PLD,Prologis,128.67,126.96,XLRE
+EQIX,Equinix,1053.79,1012.71,XLRE
+AMT,American Tower,191.64,188.79,XLRE
+SPG,Simon Property Group,232.97,228.42,XLRE
+DLR,Digital Realty Trust,179.99,174.2,XLRE
+PSA,Public Storage,332.59,337.46,XLRE
+O,Realty Income,58.82,59.04,XLRE
+VMRK,Vivmark Residential,64.22,65.51,XLRE
+VTR,Ventas,88.92,88.75,XLRE
+EXR,Extra Space Storage,158.5,159.19,XLRE
+IRM,Iron Mountain,113.75,106.52,XLRE
+CCI,Crown Castle,90.83,88.6,XLRE
+CBRE,CBRE Group,133.12,135.51,XLRE
+VICI,VICI Properties,25.01,24.79,XLRE
+SBAC,SBA Communications,189.35,189.42,XLRE
+ESS,Essex Property Trust,273.32,272.18,XLRE
+HST,Host Hotels & Resorts,25.5,24.62,XLRE
+KIM,Kimco Realty,25.55,25.52,XLRE
+INVH,Invitation Homes,26.85,27.1,XLRE
+WY,Weyerhaeuser,20.81,20.98,XLRE
+REG,Regency Centers,76.11,74.84,XLRE
+DOC,Healthpeak Properties,19.98,20.26,XLRE
+MAA,Mid-America Apartment Communities,117.89,118.93,XLRE
+CSGP,CoStar Group,30.96,30.55,XLRE
+UDR,UDR Inc.,36.44,36.58,XLRE
+BXP,BXP Inc.,63.78,65.01,XLRE
+CPT,Camden Property Trust,99.15,99.44,XLRE
+FRT,Federal Realty Investment Trust,112.92,112.58,XLRE
+ARE,Alexandria Real Estate Equities,43.84,44.8,XLRE
+AAPL,Apple,356.27,342.37,XLK
+NVDA,Nvidia,162.85,186.64,XLK
+MSFT,Microsoft,523.88,530.61,XLK
+AVGO,Broadcom,347.01,293.69,XLK
+MU,Micron Technology,778.31,690,XLK
+AMD,Advanced Micro Devices,534.06,449.04,XLK
+PLTR,Palantir Technologies,167.99,160.38,XLK
+ORCL,Oracle,125.35,116.1,XLK
+CSCO,Cisco Systems,95.64,93.85,XLK
+INTC,Intel,59.66,56.28,XLK
+AMAT,Applied Materials,370.5,332.715,XLK
+LRCX,Lam Research,225.92,200.44,XLK
+TXN,Texas Instruments,303.6,277.36,XLK
+PANW,Palo Alto Networks,322.24,313.84,XLK
+ANET,Arista Networks,197.29,170.8,XLK
+IBM,IBM,247.13,245,XLK
+CRWD,CrowdStrike,226.61,216.9,XLK
+DELL,Dell Technologies,344.53,300.8,XLK
+KLAC,KLA Corporation,152.32,138.49,XLK
+APH,Amphenol,78.23,74.59,XLK
+ADI,Analog Devices,397.97,363.56,XLK
+QCOM,Qualcomm,172.47,165.41,XLK
+CRM,Salesforce,217.84,213.65,XLK
+ACN,Accenture,250.49,260.5,XLK
+MRVL,Marvell Technology,156.76,141.2,XLK
+SNDK,Sandisk,885.01,880,XLK
+STX,Seagate Technology,528.29,460.99,XLK
+WDC,Western Digital,295.65,235.95,XLK
+NOW,ServiceNow,102.25,101.97,XLK
+GLW,Corning,114.08,106.13,XLK
+ADBE,Adobe,243.08,239.3,XLK
+FTNT,Fortinet,127.22,118.84,XLK
+INTU,Intuit,341.7,341.5,XLK
+CDNS,Cadence Design Systems,323.01,319.92,XLK
+MSI,Motorola Solutions,531.2,514.51,XLK
+SNPS,Synopsys,455.2,450.46,XLK
+MPWR,Monolithic Power Systems,1390.54,1190.44,XLK
+NXPI,NXP Semiconductors,265.09,248.29,XLK
+DDOG,Datadog,184.16,179.04,XLK
+HPE,Hewlett Packard Enterprise,48.29,44.77,XLK
+TEL,TE Connectivity,216.34,1129,XLK
+ADSK,Autodesk,264.42,261.72,XLK
+LITE,Lumentum,596.62,538.59,XLK
+KEYS,Keysight Technologies,297.68,272.13,XLK
+ROP,Roper Technologies,479.975,476.6,XLK
+WDAY,Workday,196.45,192.9,XLK
+COHR,Coherent,218.15,192.81,XLK
+CIEN,Ciena,250.8,243.39,XLK
+TER,Teradyne,249.55,218.215,XLK
+MCHP,Microchip Technology,61.68,58.35,XLK
+P,Everpure,107.99,96.75,XLK
+NTAP,NetApp,181.37,169.19,XLK
+TWLO,Twilio,211.21,202.02,XLK
+OKTA,Okta,182.87,168.69,XLK
+TDY,Teledyne Technologies,643.73,618.6,XLK
+CTSH,Cognizant,63.01,64.72,XLK
+VRSN,VeriSign,313.02,308.67,XLK
+FLEX,Flex Ltd.,74.98,69.775,XLK
+ON,ON Semiconductor,71.06,63.31,XLK
+HPQ,HP Inc.,29.36,28.46,XLK
+JBL,Jabil,254.25,239.09,XLK
+Q,Qnity Electronics,118.36,117,XLK
+BR,Broadridge Financial Solutions,192.45,190.4,XLK
+CDW,CDW,171.65,157,XLK
+PTC,PTC Inc.,196,195.07,XLK
+SWKS,Skyworks Solutions,89.94,82.19,XLK
+FSLR,First Solar,171.39,201.14,XLK
+GEN,Gen Digital,30.4,29.79,XLK
+SMCI,Super Micro Computer,26.865,28.76,XLK
+FFIV,F5,309.14,310.84,XLK
+TYL,Tyler Technologies,424.06,420.56,XLK
+FICO,Fair Isaac,720.19,704.55,XLK
+ZBRA,Zebra Technologies,324,322.02,XLK
+GDDY,GoDaddy,114.12,114.38,XLK
+TRMB,Trimble,55.64,54.11,XLK
+AKAM,Akamai Technologies,85.4,83.09,XLK
+IT,Gartner,192.15,190.1,XLK
+NEE,NextEra Energy,85.12,86.95,XLU
+SO,Southern Company,93.59,92.34,XLU
+DUK,Duke Energy,129.16,127.78,XLU
+CEG,Constellation Energy,280.2,249.95,XLU
+AEP,American Electric Power,129.18,126.53,XLU
+D,Dominion Energy,67.66,68.6,XLU
+ETR,Entergy,111.15,110.55,XLU
+XEL,Xcel Energy,81.61,79.67,XLU
+SRE,Sempra,79.54,78.17,XLU
+EXC,Exelon,46.25,45.62,XLU
+VST,Vistra,133.01,124.8,XLU
+ED,Consolidated Edison,121,118.56,XLU
+WEC,WEC Energy Group,117.6,115.87,XLU
+AEE,Ameren,114.77,112.85,XLU
+ATO,Atmos Energy,176.3,173.22,XLU
+AWK,American Water Works,149.6,150.29,XLU
+PCG,PG&E,13.25,12.97,XLU
+DTE,DTE Energy,139.72,135.08,XLU
+CNP,CenterPoint Energy,41.19,40.66,XLU
+FE,FirstEnergy,47,46.43,XLU
+ES,Eversource Energy,71.73,69.84,XLU
+PPL,PPL Corporation,35.67,35.8,XLU
+EIX,Edison International,60.18,59.37,XLU
+NI,NiSource,46.05,44.15,XLU
+CMS,CMS Energy,70.38,69.18,XLU
+EVRG,Evergy,88.775,87.54,XLU
+NRG,NRG Energy,97.1,88.29,XLU
+LNT,Alliant Energy,73.43,72.67,XLU
+PNW,Pinnacle West Capital,107,104.22,XLU
+AES,AES Corporation,14.91,14.87,XLU
+PEG,Public Service Enterprise Group,75.88,72.61,XLU

@@ -1,0 +1,11 @@
+XLC;Communication Services;Telecom, media, search engines, and social networking platforms
+XLY;Consumer Discretionary;Non-essential goods and services like retail, automotive, and entertainment
+XLP;Consumer Staples;Essential items like groceries, household goods, and beverages
+XLE;Energy;Oil, gas, and consumable fuel exploration, production, and equipment
+XLF;Financials;Banks, investment firms, insurance companies, and fintech providers
+XLV;Health Care;Biotechnology, pharmaceuticals, medical devices, and healthcare facilities
+XLI;Industrials;Aerospace, defense, machinery, transportation, and manufacturing
+XLB;Materials;Chemicals, construction materials, paper, and mining companies
+XLRE;Real Estate;Real estate development and Real Estate Investment Trusts (REITs)
+XLK;Technology;Software, hardware, semiconductors, and IT services
+XLU;Utilities;Electric, gas, and water companies
