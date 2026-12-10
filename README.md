@@ -13,16 +13,13 @@ This will add postgres permanetly to your path so that you don't have to add it 
 
 4) Connect to the Postgress app
 
-5) 1. Create the data base
-ex. createdb portfolioDB
+5) Create the data base: createdb portfolioDB
 
-6. Run create table script 
-ex. psql -d portfolioManagement -f create-tables.sql  
+6. Run create table script: psql -d portfolioManagement -f create-tables.sql  
 
-7. Run queries script (only need to run query 1 and 7 to calculate and load total_value and percent_return onto the portfolio table)
-ex. psql -d portfolioManagement -f queries.sql
+7. Run queries script (only need to run query 1 and 7 to calculate and load total_value and percent_return onto the portfolio table): psql -d portfolioManagement -f queries.sql
 
 9.  Launch the java gui file: 
-ex. javac -cp .:postgresql-42.7.4.jar Portfolio_Management.java
-ex. java -cp .:postgresql-42.7.4.jar Portfolio_Management
+      javac -cp .:postgresql-42.7.4.jar Portfolio_Management.java
+      java -cp .:postgresql-42.7.4.jar Portfolio_Management
 
