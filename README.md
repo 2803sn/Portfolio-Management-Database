@@ -12,10 +12,11 @@ This is a desktop stock portfolio management app built with Java Swing and JDBC,
 **`postgresql-42.7.4.jar`
 
 ##Configuration
+
 ###1. OS & PostgreSQL Setup
 
 **On Windows: Install PostgreSQL, make sure the PostgreSQL service is running, and add PostgreSQL's `bin` folder (for example `C:\Program Files\PostgreSQL\16\bin`) to your Windows **Environment Variables -> Path** so `createdb` and `psql` work in Command Prompt or PowerShell.
-- **On Mac (Postgres.app users):** Add Postgres to your PATH permanently so you do not have to set it every time you run the database:
+**On Mac (Postgres.app users):** Add Postgres to your PATH permanently so you do not have to set it every time you run the database:
 Add Postgres to your PATH permanently so you do not have to set it every time you run the database:
 ```bash
 echo 'export PATH="/Applications/Postgres.app/Contents/Versions/latest/bin:$PATH"' >> ~/.zshrc
