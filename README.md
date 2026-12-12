@@ -52,7 +52,7 @@ Open VS code, open project folder and open Command Prompt,navigate to the projec
 OR
 
 Open Powershell, go to the project folder and run:
-**On Mac/Linux:
+
 **On Windows:
 ```
 javac -cp ".;postgresql-42.7.4.jar" Portfolio_Management.java
