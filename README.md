@@ -38,7 +38,7 @@ createdb portfolioManagement
 psql -d portfolioManagement -f create-tables.sql
 psql -d portfolioManagement -f queries.sql
 ```
-###3.
+###3. JAVA and JDBC Configuration
 1. Open 'Portfolio_Management.java' and update the database connection details at the top of the file to match your local PostgreSQL setup
   - URL
   - username
