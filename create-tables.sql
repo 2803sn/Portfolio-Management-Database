@@ -221,18 +221,3 @@ COPY investment_goal(
 	target_value)
 FROM 'C:/Users/Public/cs166/investment_goal.txt'
 WITH DELIMITER ',';
-
-CREATE TRIGGER trg_transactions_change
-AFTER INSERT OR UPDATE OR DELETE ON transactions
-FOR EACH ROW
-EXECUTE FUNCTION fn_apply_transaction_change();
-
-CREATE TRIGGER trg_stock_price_update
-AFTER UPDATE OF current_price ON stock
-FOR EACH ROW
-EXECUTE FUNCTION fn_stock_price_update();
-
-CREATE TRIGGER trg_portfolio_goal_sync
-AFTER INSERT OR UPDATE OF total_value OR DELETE ON portfolio
-FOR EACH ROW
-EXECUTE FUNCTION fn_portfolio_goal_sync();
